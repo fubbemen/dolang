@@ -1,0 +1,4 @@
+Do a as string 
+@a = "o"
+
+if @a = "o" then print "a"

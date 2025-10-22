@@ -1,0 +1,3 @@
+do a as boolean
+@a = true
+print @a

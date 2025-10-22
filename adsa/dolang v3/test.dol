@@ -1,0 +1,7 @@
+do a as integer
+do b as integer
+@a = ask "num 1"
+@b = ask "num 2"
+do answer as integer
+@answer = @b + @a
+print @answer
